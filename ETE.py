@@ -108,6 +108,11 @@ def get_student_records() -> pd.DataFrame:
         return pd.read_sql_query("SELECT * FROM student ORDER BY Student_ID", connection)
 
 
+def flash(message: str) -> None:
+    """Store a message so it survives st.rerun()."""
+    st.session_state["flash_message"] = message
+
+
 def render_chart(figure: plt.Figure) -> None:
     st.pyplot(figure)
     plt.close(figure)
@@ -136,6 +141,7 @@ with st.expander("Dataset overview and NumPy/Pandas analysis", expanded=True):
     st.write(
         {
             "Missing values before handling": int(missing_before.sum()),
+            "Missing values after handling": int(df.isna().sum().sum()),
             "Columns with missing values": {
                 column: int(count)
                 for column, count in missing_before.items()
@@ -263,6 +269,8 @@ st.download_button(
 )
 
 st.header("Student records database")
+if "flash_message" in st.session_state:
+    st.success(st.session_state.pop("flash_message"))
 st.caption(
     "Source CSV rows are imported the first time the database is empty. "
     "Age is available for records added in the app because it is not present in the CSV."
@@ -310,7 +318,7 @@ with st.expander("Add a student record"):
                     int(new_score),
                 ),
             )
-            st.success(f"Student added with ID {cursor.lastrowid}.")
+            flash(f"Student added with ID {cursor.lastrowid}.")
         st.rerun()
 
 database_records = get_student_records()
@@ -326,7 +334,7 @@ if not database_records.empty:
                 "Gender",
                 ["Female", "Male"],
                 index=0 if selected_record["Gender"] == "Female" else 1,
-                key="updated_gender",
+                key=f"updated_gender_{selected_id}",
             )
             age_value = selected_record["Age"]
             updated_age = st.number_input(
@@ -334,28 +342,28 @@ if not database_records.empty:
                 min_value=1,
                 max_value=120,
                 value=int(age_value) if pd.notna(age_value) else 18,
-                key="updated_age",
+                key=f"updated_age_{selected_id}",
             )
             updated_hours = st.number_input(
                 "Hours studied",
                 min_value=0,
                 max_value=168,
                 value=int(selected_record["Hours_Studied"]),
-                key="updated_hours",
+                key=f"updated_hours_{selected_id}",
             )
             updated_attendance = st.number_input(
                 "Attendance (%)",
                 min_value=0,
                 max_value=100,
                 value=int(selected_record["Attendance"]),
-                key="updated_attendance",
+                key=f"updated_attendance_{selected_id}",
             )
             updated_score = st.number_input(
                 "Exam score",
                 min_value=0,
                 max_value=max_exam_score,
                 value=int(selected_record["Exam_Score"]),
-                key="updated_score",
+                key=f"updated_score_{selected_id}",
             )
             update_submitted = st.form_submit_button("Update student")
         if update_submitted:
@@ -372,15 +380,24 @@ if not database_records.empty:
                         int(selected_id),
                     ),
                 )
-            st.success(f"Student {selected_id} updated.")
+            flash(f"Student {selected_id} updated.")
             st.rerun()
 
     with st.expander("Delete a student record"):
         delete_id = st.selectbox("Student ID to delete", student_ids, key="delete_id")
-        if st.button("Delete student"):
+        st.dataframe(
+            database_records.loc[database_records["Student_ID"] == delete_id],
+            width="stretch",
+            hide_index=True,
+        )
+        confirm_delete = st.checkbox(
+            f"I confirm deleting student {delete_id}", key="confirm_delete"
+        )
+        if st.button("Delete student", disabled=not confirm_delete):
             with sqlite3.connect(DB_PATH) as connection:
                 connection.execute(
                     "DELETE FROM student WHERE Student_ID = ?", (int(delete_id),)
                 )
-            st.success(f"Student {delete_id} deleted.")
+            flash(f"Student {delete_id} deleted.")
+            del st.session_state["confirm_delete"]
             st.rerun()
