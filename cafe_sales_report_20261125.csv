@@ -1,0 +1,4 @@
+Order ID,Customer Name,Order Date,Order Status,Item Name,Category,Quantity,Unit Price (INR),Item Subtotal (INR),Order Gross Total (INR),Order Discount (INR),Order Final Amount (INR)
+3,Brian O'Conner,2026-11-25 10:55:48,Completed,Veg Sandwich,Snacks,2,100.0,200.0,200.0,0.0,200.0
+2,Dom Torreto,2026-11-25 10:50:55,Completed,Corona Beer,Beverages,2,1500.0,3000.0,3000.0,450.0,2550.0
+1,Aditya Basu,2026-11-25 10:48:28,Completed,Cappuccino,Beverages,3,120.0,360.0,360.0,0.0,360.0
