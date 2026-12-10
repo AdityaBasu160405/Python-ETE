@@ -1,0 +1,101 @@
+Item_ID,Item_Name,Franchise,Category,Unit_Price_INR,Units_In_Stock,Units_Sold,Restock_Date,Supplier,Customer_Rating,Total_Revenue_INR,Inventory_Value_INR,Sell_Through_Rate,Log_Total_Revenue,Stock_Status,Revenue_Rank,Performance_Segment,Restock_Month,Restock_Year
+POP-1001,Disney Footwear Special Edition,Disney,Footwear,152.26,157.0,330,2025-12-31,MerchCorp,3.9,50245.799999999996,23904.82,0.6776,10.8247,Sufficient Stock,99,Low,12,2025
+POP-1002,Anime / Manga Home Decor Special Edition,Anime / Manga,Home decor,1683.67,37.0,521,2025-12-08,PopDistributors,4.3,877192.0700000001,62295.79,0.9337,13.6845,Reorder Required,74,Low,12,2025
+POP-1003,Harry Potter Apparel Special Edition,Harry Potter,Apparel,1475.8,229.0,409,2026-05-15,FandomImports,3.1,603602.2,337958.2,0.6411,13.3107,Sufficient Stock,80,Low,5,2026
+POP-1004,Disney Footwear Special Edition,Disney,Footwear,866.25,364.0,663,2026-10-19,GeekSupply Co.,4.9,574323.75,315315.0,0.6456,13.261,Sufficient Stock,82,Low,10,2026
+POP-1005,Star Wars Stationery Special Edition,Star Wars,Stationery,2473.29,50.0,981,2026-05-26,MerchCorp,4.8,2426297.4899999998,123664.5,0.9515,14.7019,Sufficient Stock,34,Medium,5,2026
+POP-1006,Harry Potter Stationery Special Edition,Harry Potter,Stationery,2259.01,437.0,480,2025-11-23,PopDistributors,3.5,1084324.8,987187.3700000001,0.5234,13.8965,Sufficient Stock,70,Low,11,2025
+POP-1007,Harry Potter Collectibles Special Edition,Harry Potter,Collectibles,3162.1,263.0,1176,2025-08-05,PopDistributors,3.0,3718629.6,831632.2999999999,0.8172,15.1289,Sufficient Stock,13,High,8,2025
+POP-1008,Disney Stationery Special Edition,Disney,Stationery,1321.94,282.0,1125,2025-10-28,MerchCorp,4.9,1487182.5,372787.08,0.7996,14.2124,Sufficient Stock,59,Medium,10,2025
+POP-1009,DC Collectibles Special Edition,DC,Collectibles,1211.95,26.0,1387,2025-05-12,FandomImports,4.0,1680974.6500000001,31510.7,0.9816,14.3349,Reorder Required,53,Medium,5,2025
+POP-1010,Star Wars Apparel Special Edition,Star Wars,Apparel,882.07,225.0,843,2025-03-11,MerchCorp,4.1,743585.01,198465.75,0.7893,13.5192,Sufficient Stock,77,Low,3,2025
+POP-1011,Disney Home Decor Special Edition,Disney,Home decor,2363.34,276.0,736,2025-09-09,GeekSupply Co.,4.4,1739418.2400000002,652281.8400000001,0.7273,14.3691,Sufficient Stock,51,Medium,9,2025
+POP-1012,Star Wars Home Decor Special Edition,Star Wars,Home decor,2577.74,285.0,863,2026-02-19,MerchCorp,4.2,2224589.6199999996,734655.8999999999,0.7517,14.6151,Sufficient Stock,38,Medium,2,2026
+POP-1013,Star Wars Home Decor Special Edition,Star Wars,Apparel,1906.69,96.0,60,2026-03-21,PopDistributors,4.9,114401.40000000001,183042.24,0.3846,11.6475,Sufficient Stock,96,Low,3,2026
+POP-1014,Harry Potter Stationery Special Edition,Harry Potter,Stationery,432.28,283.0,584,2025-07-01,MerchCorp,4.9,252451.52,122335.23999999999,0.6736,12.439,Sufficient Stock,93,Low,7,2025
+POP-1015,Anime / Manga Apparel Special Edition,Anime / Manga,Apparel,1254.53,366.0,1223,2025-06-16,FandomImports,4.7,1534290.19,459157.98,0.7697,14.2436,Sufficient Stock,58,Medium,6,2025
+POP-1016,Star Wars Stationery Special Edition,Star Wars,Stationery,1223.91,447.0,1158,2025-04-01,OtakuGoods,4.3,1417287.78,547087.77,0.7215,14.1643,Sufficient Stock,62,Medium,4,2025
+POP-1017,Gaming / Esports Stationery Special Edition,Gaming / Esports,Stationery,3178.92,480.0,159,2026-06-15,MerchCorp,4.6,505448.28,1525881.6,0.2488,13.1332,Sufficient Stock,84,Low,6,2026
+POP-1018,Harry Potter Apparel Special Edition,Harry Potter,Apparel,3248.38,452.0,323,2025-02-08,FandomImports,4.4,1049226.74,1468267.76,0.4168,13.8636,Sufficient Stock,72,Low,2,2025
+POP-1019,DC Apparel Special Edition,DC,Apparel,794.18,316.0,579,2025-05-06,FandomImports,4.1,459830.22,250960.87999999998,0.6469,13.0386,Sufficient Stock,86,Low,5,2025
+POP-1020,Anime / Manga Apparel Special Edition,Anime / Manga,Apparel,4490.17,303.0,1375,2026-03-27,PopDistributors,3.3,6173983.75,1360521.51,0.8194,15.6359,Sufficient Stock,1,High,3,2026
+POP-1021,Gaming / Esports Apparel Special Edition,Gaming / Esports,Apparel,1310.5,146.0,314,2025-06-22,FandomImports,4.6,411497.0,191333.0,0.6826,12.9276,Sufficient Stock,90,Low,6,2025
+POP-1022,Gaming / Esports Home Decor Special Edition,Gaming / Esports,Home decor,4398.28,3.0,691,2026-10-15,FandomImports,4.6,3039211.48,13194.84,0.9957,14.9271,Reorder Required,22,High,10,2026
+POP-1023,DC Accessories Special Edition,DC,Accessories,1938.01,34.0,847,2025-08-08,FandomImports,4.3,1641494.47,65892.34,0.9614,14.3111,Reorder Required,55,Medium,8,2025
+POP-1024,Anime / Manga Accessories Special Edition,Anime / Manga,Accessories,293.77,191.0,1087,2026-09-30,FandomImports,4.6,319327.99,56110.07,0.8505,12.674,Sufficient Stock,92,Low,9,2026
+POP-1025,Harry Potter Apparel Special Edition,Harry Potter,Apparel,1651.06,48.0,1012,2025-02-27,GeekSupply Co.,4.3,1670872.72,79250.88,0.9547,14.3289,Reorder Required,54,Medium,2,2025
+POP-1026,Marvel Accessories Special Edition,Marvel,Accessories,2909.43,0.0,453,2026-10-22,GeekSupply Co.,3.4,1317971.79,0.0,1.0,14.0916,Reorder Required,63,Medium,10,2026
+POP-1027,Anime / Manga Accessories Special Edition,Anime / Manga,Accessories,3111.07,171.0,622,2026-04-21,PopDistributors,3.5,1935085.54,531992.97,0.7844,14.4757,Sufficient Stock,46,Medium,4,2026
+POP-1028,DC Apparel Special Edition,DC,Apparel,2459.57,219.0,1002,2026-04-01,MerchCorp,3.4,2464489.14,538645.8300000001,0.8206,14.7175,Sufficient Stock,33,High,4,2026
+POP-1029,Gaming / Esports Accessories Special Edition,Gaming / Esports,Accessories,2097.86,157.0,273,2025-12-27,FandomImports,3.8,572715.78,329364.02,0.6349,13.2581,Sufficient Stock,83,Low,12,2025
+POP-1030,Harry Potter Stationery Special Edition,Harry Potter,Stationery,2555.08,476.0,1086,2025-01-01,MerchCorp,3.1,2774816.88,1216218.08,0.6953,14.8361,Sufficient Stock,26,High,1,2025
+POP-1031,Anime / Manga Collectibles Special Edition,Anime / Manga,Collectibles,2728.23,45.0,1013,2026-01-22,MerchCorp,4.2,2763696.99,122770.35,0.9575,14.8321,Reorder Required,27,High,1,2026
+POP-1032,Marvel Collectibles Special Edition,Marvel,Collectibles,501.71,372.0,14,2025-12-14,PopDistributors,3.7,7023.94,186636.12,0.0363,8.8572,Sufficient Stock,100,Low,12,2025
+POP-1033,Marvel Apparel Special Edition,Marvel,Apparel,1758.0,5.0,1136,2025-07-09,FandomImports,4.3,1997088.0,8790.0,0.9956,14.5072,Reorder Required,42,Medium,7,2025
+POP-1034,Star Wars Home Decor Special Edition,Star Wars,Home decor,1203.4,98.0,1229,2026-05-20,FandomImports,3.8,1478978.6,117933.20000000001,0.9261,14.2069,Sufficient Stock,60,Medium,5,2026
+POP-1035,Star Wars Apparel Special Edition,Star Wars,Apparel,3643.66,379.0,783,2025-07-10,OtakuGoods,4.4,2852985.78,1380947.14,0.6738,14.8639,Sufficient Stock,24,High,7,2025
+POP-1036,Disney Home Decor Special Edition,Disney,Home decor,2195.81,232.0,886,2025-08-15,MerchCorp,3.7,1945487.66,509427.92,0.7925,14.481,Sufficient Stock,44,Medium,8,2025
+POP-1037,DC Collectibles Special Edition,DC,Collectibles,4427.89,36.0,1001,2026-01-04,MerchCorp,3.5,4432317.890000001,159404.04,0.9653,15.3044,Reorder Required,8,High,1,2026
+POP-1038,Anime / Manga Apparel Special Edition,Anime / Manga,Apparel,1884.89,279.0,893,2026-02-13,GeekSupply Co.,4.0,1683206.77,525884.31,0.7619,14.3362,Sufficient Stock,52,Medium,2,2026
+POP-1039,Anime / Manga Footwear Special Edition,Anime / Manga,Footwear,3701.48,348.0,1383,2025-04-27,OtakuGoods,4.4,5119146.84,1288115.04,0.799,15.4485,Sufficient Stock,4,High,4,2025
+POP-1040,Disney Stationery Special Edition,Disney,Stationery,3622.8,496.0,56,2025-05-14,GeekSupply Co.,3.7,202876.80000000002,1796908.8,0.1014,12.2204,Sufficient Stock,95,Low,5,2025
+POP-1041,Gaming / Esports Accessories Special Edition,Gaming / Esports,Accessories,805.62,301.0,876,2025-01-01,GeekSupply Co.,4.9,705723.12,242491.62,0.7443,13.467,Sufficient Stock,79,Low,1,2025
+POP-1042,Gaming / Esports Home Decor Special Edition,Gaming / Esports,Home decor,2360.66,180.0,832,2026-07-10,GeekSupply Co.,3.1,1964069.1199999999,424918.8,0.8221,14.4905,Sufficient Stock,43,Medium,7,2026
+POP-1043,Disney Footwear Special Edition,Disney,Footwear,3176.79,94.0,945,2025-06-22,PopDistributors,3.8,3002066.55,298618.26,0.9095,14.9148,Sufficient Stock,23,High,6,2025
+POP-1044,Gaming / Esports Accessories Special Edition,Gaming / Esports,Accessories,3883.86,98.0,665,2025-05-29,PopDistributors,4.9,2582766.9,380618.28,0.8716,14.7644,Sufficient Stock,30,High,5,2025
+POP-1045,Star Wars Accessories Special Edition,Star Wars,Accessories,1567.92,187.0,278,2025-03-21,GeekSupply Co.,4.1,435881.76,293201.04000000004,0.5978,12.9851,Sufficient Stock,87,Low,3,2025
+POP-1046,Anime / Manga Apparel Special Edition,Anime / Manga,Apparel,1108.05,480.0,379,2025-08-01,OtakuGoods,3.8,419950.95,531864.0,0.4412,12.9479,Sufficient Stock,89,Low,8,2025
+POP-1047,Disney Accessories Special Edition,Disney,Accessories,3243.5,115.0,645,2025-07-22,MerchCorp,4.1,2092057.5,373002.5,0.8487,14.5537,Sufficient Stock,40,Medium,7,2025
+POP-1048,Anime / Manga Stationery Special Edition,Anime / Manga,Stationery,3671.33,190.0,1139,2025-08-17,OtakuGoods,4.2,4181644.87,697552.7,0.857,15.2462,Sufficient Stock,9,High,8,2025
+POP-1049,Marvel Footwear Special Edition,Marvel,Footwear,1666.7,252.0,666,2025-08-15,FandomImports,4.5,1110022.2,420008.4,0.7255,13.9199,Sufficient Stock,68,Low,8,2025
+POP-1050,Star Wars Accessories Special Edition,Star Wars,Accessories,568.37,468.0,129,2026-10-21,PopDistributors,3.3,73319.73,265997.16,0.2161,11.2026,Sufficient Stock,98,Low,10,2026
+POP-1051,Harry Potter Apparel Special Edition,Harry Potter,Apparel,4241.28,415.0,840,2026-06-16,MerchCorp,3.5,3562675.1999999997,1760131.2,0.6693,15.086,Sufficient Stock,15,High,6,2026
+POP-1052,Star Wars Stationery Special Edition,Star Wars,Stationery,1879.44,470.0,1091,2026-03-17,MerchCorp,4.2,2050469.04,883336.8,0.6989,14.5336,Sufficient Stock,41,Medium,3,2026
+POP-1053,Disney Collectibles Special Edition,Disney,Collectibles,2402.22,160.0,1379,2026-02-06,FandomImports,4.7,3312661.38,384355.19999999995,0.896,15.0133,Sufficient Stock,17,High,2,2026
+POP-1054,Harry Potter Footwear Special Edition,Harry Potter,Footwear,3794.04,255.0,750,2025-02-16,FandomImports,4.1,2845530.0,967480.2,0.7463,14.8613,Sufficient Stock,25,High,2,2025
+POP-1055,Marvel Accessories Special Edition,Marvel,Accessories,3089.25,322.0,126,2025-08-21,GeekSupply Co.,3.5,389245.5,994738.5,0.2812,12.872,Sufficient Stock,91,Low,8,2025
+POP-1056,Disney Apparel Special Edition,Disney,Apparel,3348.19,50.0,800,2025-11-01,PopDistributors,4.4,2678552.0,167409.5,0.9412,14.8008,Sufficient Stock,29,High,11,2025
+POP-1057,DC Collectibles Special Edition,DC,Collectibles,1059.46,17.0,1160,2026-06-10,PopDistributors,4.5,1228973.6,18010.82,0.9856,14.0217,Reorder Required,66,Medium,6,2026
+POP-1058,Anime / Manga Collectibles Special Edition,Anime / Manga,Collectibles,2505.3,280.0,1426,2025-05-23,OtakuGoods,3.5,3572557.8000000003,701484.0,0.8359,15.0888,Sufficient Stock,14,High,5,2025
+POP-1059,Marvel Home Decor Special Edition,Marvel,Home decor,3176.66,489.0,1022,2026-02-19,GeekSupply Co.,3.8,3246546.52,1553386.74,0.6764,14.9931,Sufficient Stock,18,High,2,2026
+POP-1060,Anime / Manga Stationery Special Edition,Anime / Manga,Stationery,1144.19,222.0,1091,2026-05-28,GeekSupply Co.,4.1,1248311.29,254010.18000000002,0.8309,14.0373,Sufficient Stock,65,Medium,5,2026
+POP-1061,Gaming / Esports Accessories Special Edition,Gaming / Esports,Accessories,911.05,53.0,643,2026-01-08,GeekSupply Co.,4.0,585805.15,48285.649999999994,0.9239,13.2807,Sufficient Stock,81,Low,1,2026
+POP-1062,DC Apparel Special Edition,DC,Apparel,4422.43,57.0,522,2026-07-20,GeekSupply Co.,3.8,2308508.46,252078.51,0.9016,14.6521,Sufficient Stock,36,Medium,7,2026
+POP-1063,DC Home Decor Special Edition,DC,Home decor,2397.37,322.0,811,2025-09-16,PopDistributors,3.6,1944267.0699999998,771953.14,0.7158,14.4804,Sufficient Stock,45,Medium,9,2025
+POP-1064,Marvel Stationery Special Edition,Marvel,Stationery,1284.61,359.0,1129,2026-10-18,PopDistributors,3.2,1450324.69,461174.99,0.7587,14.1873,Sufficient Stock,61,Medium,10,2026
+POP-1065,DC Home Decor Special Edition,DC,Home decor,4483.7,173.0,1151,2026-04-16,GeekSupply Co.,3.1,5160738.7,775680.1,0.8693,15.4566,Sufficient Stock,3,High,4,2026
+POP-1066,Harry Potter Footwear Special Edition,Harry Potter,Footwear,4349.57,279.0,569,2025-01-12,OtakuGoods,4.08080808080808,2474905.3299999996,1213530.03,0.671,14.7217,Sufficient Stock,32,High,1,2025
+POP-1067,DC Stationery Special Edition,DC,Stationery,2578.58,113.0,497,2025-11-26,MerchCorp,4.7,1281554.26,291379.54,0.8148,14.0636,Sufficient Stock,64,Medium,11,2025
+POP-1068,Anime / Manga Stationery Special Edition,Anime / Manga,Stationery,3989.47,287.0,1270,2025-12-24,MerchCorp,3.7,5066626.899999999,1144977.89,0.8157,15.4382,Sufficient Stock,5,High,12,2025
+POP-1069,Anime / Manga Accessories Special Edition,Anime / Manga,Accessories,970.88,430.0,906,2026-02-12,OtakuGoods,4.9,879617.28,417478.4,0.6781,13.6872,Sufficient Stock,73,Low,2,2026
+POP-1070,Disney Stationery Special Edition,Disney,Stationery,1363.09,341.0,1305,2026-10-30,GeekSupply Co.,4.4,1778832.45,464813.68999999994,0.7928,14.3915,Sufficient Stock,50,Medium,10,2026
+POP-1071,Anime / Manga Home Decor Special Edition,Anime / Manga,Home decor,3196.56,150.0,1222,2026-01-08,PopDistributors,4.0,3906196.32,479484.0,0.8907,15.1781,Sufficient Stock,12,High,1,2026
+POP-1072,Disney Stationery Special Edition,Disney,Stationery,3832.98,449.0,713,2025-01-08,MerchCorp,4.0,2732914.74,1721008.02,0.6136,14.8209,Sufficient Stock,28,High,1,2025
+POP-1073,Anime / Manga Accessories Special Edition,Anime / Manga,Accessories,3875.01,126.0,1480,2025-05-02,FandomImports,3.2,5735014.800000001,488251.26,0.9215,15.5621,Sufficient Stock,2,High,5,2025
+POP-1074,Harry Potter Accessories Special Edition,Harry Potter,Accessories,1909.61,154.0,590,2025-12-14,FandomImports,3.2,1126669.9,294079.94,0.793,13.9348,Sufficient Stock,67,Low,12,2025
+POP-1075,Disney Footwear Special Edition,Disney,Footwear,4011.8,489.0,799,2025-03-31,OtakuGoods,4.2,3205428.2,1961770.2000000002,0.6203,14.9804,Sufficient Stock,19,High,3,2025
+POP-1076,Star Wars Home Decor Special Edition,Star Wars,Home decor,3851.54,385.0,870,2026-10-10,GeekSupply Co.,4.1,3350839.8,1482842.9,0.6932,15.0247,Sufficient Stock,16,High,10,2026
+POP-1077,Gaming / Esports Collectibles Special Edition,Gaming / Esports,Collectibles,4220.01,473.0,256,2025-11-12,MerchCorp,3.4,1080322.56,1996064.7300000002,0.3512,13.8928,Sufficient Stock,71,Low,11,2025
+POP-1078,Marvel Collectibles Special Edition,Marvel,Collectibles,3566.23,272.0,1109,2025-06-27,GeekSupply Co.,4.9,3954949.07,970014.56,0.803,15.1905,Sufficient Stock,10,High,6,2025
+POP-1079,Anime / Manga Stationery Special Edition,Anime / Manga,Stationery,3060.1,103.0,163,2026-06-24,MerchCorp,4.6,498796.3,315190.3,0.6128,13.12,Sufficient Stock,85,Low,6,2026
+POP-1080,DC Footwear Special Edition,DC,Footwear,2675.99,416.0,1468,2025-02-10,OtakuGoods,3.2,3928353.32,1113211.8399999999,0.7792,15.1837,Sufficient Stock,11,High,2,2025
+POP-1081,Anime / Manga Apparel Special Edition,Anime / Manga,Apparel,1769.43,392.0,1006,2026-05-17,Unknown Supplier,4.9,1780046.58,693616.56,0.7196,14.3922,Sufficient Stock,49,Medium,5,2026
+POP-1082,DC Stationery Special Edition,DC,Stationery,4239.58,298.0,1119,2025-05-25,FandomImports,4.9,4744090.02,1263394.84,0.7897,15.3724,Sufficient Stock,6,High,5,2025
+POP-1083,Gaming / Esports Footwear Special Edition,Gaming / Esports,Footwear,4385.44,245.0,706,2025-07-20,GeekSupply Co.,5.0,3096120.6399999997,1074432.7999999998,0.7424,14.9457,Sufficient Stock,21,High,7,2025
+POP-1084,Gaming / Esports Home Decor Special Edition,Gaming / Esports,Home decor,1385.06,175.0,1318,2026-04-06,FandomImports,3.1,1825509.0799999998,242385.5,0.8828,14.4174,Sufficient Stock,48,Medium,4,2026
+POP-1085,Gaming / Esports Home Decor Special Edition,Gaming / Esports,Home decor,1478.33,38.0,1253,2026-07-12,GeekSupply Co.,4.5,1852347.49,56176.53999999999,0.9706,14.432,Reorder Required,47,Medium,7,2026
+POP-1086,DC Home Decor Special Edition,DC,Home decor,2262.42,476.0,1102,2026-07-01,FandomImports,4.1,2493186.84,1076911.92,0.6984,14.7291,Sufficient Stock,31,High,7,2026
+POP-1087,Anime / Manga Home Decor Special Edition,Anime / Manga,Home decor,2100.65,169.0,1080,2025-09-10,PopDistributors,4.4,2268702.0,355009.85000000003,0.8647,14.6347,Sufficient Stock,37,Medium,9,2025
+POP-1088,Gaming / Esports Home Decor Special Edition,Gaming / Esports,Home decor,4475.89,246.0,1018,2026-01-25,PopDistributors,4.9,4556456.0200000005,1101068.9400000002,0.8054,15.3321,Sufficient Stock,7,High,1,2026
+POP-1089,Harry Potter Footwear Special Edition,Harry Potter,Footwear,915.27,25.0,103,2026-08-17,PopDistributors,4.4,94272.81,22881.75,0.8047,11.454,Reorder Required,97,Low,8,2026
+POP-1090,Disney Footwear Special Edition,Disney,Footwear,228.63,354.0,967,2025-09-13,PopDistributors,4.7,221085.21,80935.02,0.732,12.3063,Sufficient Stock,94,Low,9,2025
+POP-1091,DC Accessories Special Edition,DC,Accessories,2298.44,305.0,1021,2026-03-26,MerchCorp,4.7,2346707.24,701024.2000000001,0.77,14.6685,Sufficient Stock,35,Medium,3,2026
+POP-1092,DC Collectibles Special Edition,DC,Collectibles,927.88,408.0,462,2025-01-10,PopDistributors,4.7,428680.56,378575.04,0.531,12.9685,Sufficient Stock,88,Low,1,2025
+POP-1093,Anime / Manga Home Decor Special Edition,Anime / Manga,Home decor,1744.14,407.0,1237,2025-08-30,OtakuGoods,3.9,2157501.18,709864.9800000001,0.7524,14.5845,Sufficient Stock,39,Medium,8,2025
+POP-1094,DC Apparel Special Edition,DC,Apparel,3387.14,12.0,921,2025-09-08,OtakuGoods,3.4,3119555.94,40645.68,0.9871,14.9532,Reorder Required,20,High,9,2025
+POP-1095,DC Footwear Special Edition,DC,Footwear,3286.09,315.0,227,2025-01-05,MerchCorp,3.8,745942.43,1035118.3500000001,0.4188,13.5224,Sufficient Stock,76,Low,1,2025
+POP-1096,Gaming / Esports Apparel Special Edition,Gaming / Esports,Apparel,1490.06,390.0,483,2025-04-29,PopDistributors,4.8,719698.98,581123.4,0.5533,13.4866,Sufficient Stock,78,Low,4,2025
+POP-1097,Anime / Manga Apparel Special Edition,Anime / Manga,Apparel,2510.05,312.0,441,2026-01-09,PopDistributors,3.3,1106932.05,783135.6000000001,0.5857,13.9171,Sufficient Stock,69,Low,1,2026
+POP-1098,Gaming / Esports Apparel Special Edition,Gaming / Esports,Apparel,2363.34,35.0,350,2025-03-06,PopDistributors,4.0,827169.0,82716.90000000001,0.9091,13.6258,Reorder Required,75,Low,3,2025
+POP-1099,Disney Accessories Special Edition,Disney,Accessories,2918.05,172.0,560,2025-05-26,FandomImports,3.5,1634108.0,501904.60000000003,0.765,14.3066,Sufficient Stock,57,Medium,5,2025
+POP-1100,Disney Footwear Special Edition,Disney,Footwear,1239.51,19.0,1322,2025-08-12,GeekSupply Co.,4.2,1638632.22,23550.69,0.9858,14.3094,Reorder Required,56,Medium,8,2025

@@ -1,0 +1,16 @@
+Student_ID,Name,Programme,Python_Marks,DBMS_Marks,Attendance
+S101,Anu,MCA,85,90,92
+S102,Rahul,MCA,,78,88
+S103,Meera,MSc AIML,76,,94
+S104,John,MCA,92,84,
+S105,Diya,MSc AIML,88,91,96
+S106,Arun,MCA,65,,80
+S107,Sara,MSc AIML,,87,90
+S108,Vivek,MCA,79,72,85
+S109,Nisha,MSc AIML,91,95,
+S110,Kiran,MCA,70,68,78
+S111,Asha,,82,88,90
+S112,Binu,MSc AIML,,80,82
+S113,Charan,MCA,73,75,86
+S114,Neha,MSc AIML,95,,98
+S115,Dev,MCA,60,65,72
